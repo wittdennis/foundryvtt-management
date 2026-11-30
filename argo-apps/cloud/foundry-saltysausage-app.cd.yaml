@@ -17,7 +17,7 @@ spec:
     namespace: foundry
   source:
     repoURL: https://charts.derwitt.dev
-    targetRevision: 15.2.8
+    targetRevision: 15.2.9
     chart: foundryvtt
     helm:
       releaseName: saltysausage
