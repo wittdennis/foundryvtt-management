@@ -17,7 +17,7 @@ spec:
     namespace: foundry
   source:
     repoURL: https://charts.derwitt.dev
-    targetRevision: 15.2.9
+    targetRevision: 15.2.10
     chart: foundryvtt
     helm:
       releaseName: code-and-quest
