@@ -17,7 +17,7 @@ spec:
     namespace: foundry
   source:
     repoURL: https://charts.derwitt.dev
-    targetRevision: 15.2.10
+    targetRevision: 15.2.11
     chart: foundryvtt
     helm:
       releaseName: shadowsea
